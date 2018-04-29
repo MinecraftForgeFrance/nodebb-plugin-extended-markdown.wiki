@@ -1,0 +1,1 @@
+Welcome to the nodebb-plugin-extended-markdown wiki!
